@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Company | Premium Industrial Hardware & Supplies</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Clash+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <style>
+        :root {
+            --accent: #C9A66B;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .sharp-edge {
+            border-radius: 6px;
+        }
+
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.88)),
+                url('https://picsum.photos/id/1015/2000/1200') center/cover fixed;
+        }
+
+        .metallic {
+            background: linear-gradient(90deg, #f8f8f8, #c9a66b, #f8f8f8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .product-card {
+            transition: all 0.5s cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+
+        .product-card:hover {
+            transform: translateY(-20px);
+            box-shadow: 0 30px 70px -15px rgba(201, 166, 107, 0.35);
+        }
+
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -6px;
+            left: 0;
+            background: var(--accent);
+            transition: all 0.4s ease;
+        }
+
+        .nav-link:hover:after {
+            width: 100%;
+        }
+
+        .section-title {
+            font-family: 'Clash Display', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-zinc-950 text-zinc-200 overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 w-full z-50 glass border-b border-white/10 sharp-edge">
+        <div class="max-w-screen-2xl mx-auto px-8 py-6 flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <div
+                    class="w-11 h-11 bg-gradient-to-br from-amber-400 to-orange-600 flex items-center justify-center text-3xl font-bold sharp-edge">
+                    YC</div>
+                <div class="text-3xl font-semibold tracking-tighter">YOUR COMPANY</div>
+            </div>
+
+            <div class="hidden md:flex items-center gap-10 text-sm font-medium">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#why" class="nav-link">Why Us</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+            </div>
+
+            <div class="flex items-center gap-6">
+                <a href="tel:9999999999" class="flex items-center gap-2 font-mono hover:text-amber-400">
+                    <i class="fa-solid fa-phone"></i> 99999 99999
+                </a>
+                <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})"
+                    class="px-8 py-4 bg-white text-black font-semibold sharp-edge hover:bg-amber-400 transition-all">
+                    GET QUOTE
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero-bg min-h-screen flex items-center">
+        <div class="max-w-screen-2xl mx-auto px-8 pt-24">
+            <div class="max-w-4xl">
+                <div
+                    class="inline-flex items-center gap-3 bg-white/10 px-8 py-4 sharp-edge text-sm tracking-widest mb-10">
+                    <span class="w-3 h-3 bg-emerald-400 rounded-full animate-pulse"></span>
+                    PREMIUM INDUSTRIAL SOLUTIONS
+                </div>
+                <h1 class="text-6xl md:text-8xl leading-none font-bold tracking-tighter section-title">
+                    PREMIUM HARDWARE<br>
+                    <span class="metallic">ENGINEERED FOR EXCELLENCE</span>
+                </h1>
+                <p class="text-2xl text-zinc-300 mt-8 max-w-2xl">
+                    Uncompromising quality industrial tools, hardware &amp; supplies for modern infrastructure and
+                    construction projects.
+                </p>
+
+                <div class="mt-12 flex flex-wrap gap-6">
+                    <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})"
+                        class="px-12 py-7 bg-gradient-to-r from-amber-400 to-orange-500 text-black text-lg font-semibold sharp-edge hover:scale-105 transition-all">
+                        REQUEST INSTANT QUOTE
+                    </button>
+                    <a href="tel:9999999999"
+                        class="px-10 py-7 border border-white/40 hover:border-amber-400 text-lg sharp-edge flex items-center gap-3 transition-all">
+                        <i class="fa-solid fa-phone"></i> 99999 99999
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-32 bg-black">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <div class="grid md:grid-cols-12 gap-20 items-center">
+                <div class="md:col-span-5">
+                    <h2 class="text-6xl font-bold tracking-tighter section-title leading-none">Building
+                        Trust.<br>Delivering Strength.</h2>
+                    <p class="text-zinc-400 mt-8 text-lg">Since 2015, Your Company has been the preferred partner for
+                        contractors, builders, and industries across India for premium hardware and industrial supplies.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-10 mt-16">
+                        <div>
+                            <div id="years" class="text-6xl font-mono text-amber-400">11</div>
+                            <div class="text-sm tracking-widest">YEARS OF EXCELLENCE</div>
+                        </div>
+                        <div>
+                            <div id="clients" class="text-6xl font-mono text-amber-400">12400</div>
+                            <div class="text-sm tracking-widest">PROJECTS DELIVERED</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:col-span-7">
+                    <img src="https://picsum.photos/id/1015/1200/700" class="rounded-xl shadow-2xl"
+                        alt="Industrial Facility">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products" class="py-32 bg-zinc-950">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <div class="text-center mb-16">
+                <span class="text-amber-400 text-sm tracking-widest">PREMIUM RANGE</span>
+                <h2 class="text-6xl font-bold tracking-tighter section-title mt-3">Signature Products</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- 8 Premium Product Cards -->
+                <div class="product-card glass sharp-edge overflow-hidden">
+                    <div class="h-64 relative"><img src="https://picsum.photos/id/201/600/400"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-8">
+                        <p class="text-amber-400 text-xs">POWER TOOLS</p>
+                        <h3 class="font-semibold text-xl mt-2">Bosch GWS 2200 Angle Grinder</h3>
+                        <p class="text-3xl font-mono mt-4">₹9,299</p>
+                        <button
+                            class="mt-6 w-full py-4 border border-white/30 hover:bg-white hover:text-black transition-all">Add
+                            to Quote</button>
+                    </div>
+                </div>
+
+                <div class="product-card glass sharp-edge overflow-hidden">
+                    <div class="h-64 relative"><img src="https://picsum.photos/id/251/600/400"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-8">
+                        <p class="text-amber-400 text-xs">DRILLING</p>
+                        <h3 class="font-semibold text-xl mt-2">Hilti TE 30-AVR Rotary Hammer</h3>
+                        <p class="text-3xl font-mono mt-4">₹48,500</p>
+                        <button
+                            class="mt-6 w-full py-4 border border-white/30 hover:bg-white hover:text-black transition-all">Add
+                            to Quote</button>
+                    </div>
+                </div>
+
+                <div class="product-card glass sharp-edge overflow-hidden">
+                    <div class="h-64 relative"><img src="https://picsum.photos/id/180/600/400"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-8">
+                        <p class="text-amber-400 text-xs">PLUMBING</p>
+                        <h3 class="font-semibold text-xl mt-2">Grohe CPVC Pipe System</h3>
+                        <p class="text-3xl font-mono mt-4">₹1,299/m</p>
+                        <button
+                            class="mt-6 w-full py-4 border border-white/30 hover:bg-white hover:text-black transition-all">Add
+                            to Quote</button>
+                    </div>
+                </div>
+
+                <div class="product-card glass sharp-edge overflow-hidden">
+                    <div class="h-64 relative"><img src="https://picsum.photos/id/866/600/400"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-8">
+                        <p class="text-amber-400 text-xs">SAFETY</p>
+                        <h3 class="font-semibold text-xl mt-2">3M Full Face Respirator</h3>
+                        <p class="text-3xl font-mono mt-4">₹6,899</p>
+                        <button
+                            class="mt-6 w-full py-4 border border-white/30 hover:bg-white hover:text-black transition-all">Add
+                            to Quote</button>
+                    </div>
+                </div>
+
+                <!-- More cards added -->
+                <div class="product-card glass sharp-edge overflow-hidden">
+                    <div class="h-64 relative"><img src="https://picsum.photos/id/1016/600/400"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-8">
+                        <p class="text-amber-400 text-xs">ELECTRICAL</p>
+                        <h3 class="font-semibold text-xl mt-2">Havells Industrial MCCB</h3>
+                        <p class="text-3xl font-mono mt-4">₹12,800</p>
+                        <button
+                            class="mt-6 w-full py-4 border border-white/30 hover:bg-white hover:text-black transition-all">Add
+                            to Quote</button>
+                    </div>
+                </div>
+
+                <div class="product-card glass sharp-edge overflow-hidden">
+                    <div class="h-64 relative"><img src="https://picsum.photos/id/133/600/400"
+                            class="w-full h-full object-cover hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-8">
+                        <p class="text-amber-400 text-xs">HEAVY DUTY</p>
+                        <h3 class="font-semibold text-xl mt-2">JCB Excavator Teeth Set</h3>
+                        <p class="text-3xl font-mono mt-4">₹4,299</p>
+                        <button
+                            class="mt-6 w-full py-4 border border-white/30 hover:bg-white hover:text-black transition-all">Add
+                            to Quote</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section id="why" class="py-32 bg-black">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <h2 class="text-6xl font-bold text-center section-title mb-20">Why Top Contractors Choose Us</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass p-10 sharp-edge">
+                    <h3 class="text-2xl font-semibold">100% Genuine Products</h3>
+                    <p class="mt-4 text-zinc-400">Direct partnership with Bosch, Hilti, 3M, Makita, Grohe &amp; more.
+                    </p>
+                </div>
+                <div class="glass p-10 sharp-edge">
+                    <h3 class="text-2xl font-semibold">Best Wholesale Price</h3>
+                    <p class="mt-4 text-zinc-400">Competitive rates with volume discounts for contractors.</p>
+                </div>
+                <div class="glass p-10 sharp-edge">
+                    <h3 class="text-2xl font-semibold">Fastest Delivery</h3>
+                    <p class="mt-4 text-zinc-400">Same day dispatch in major cities. Pan-India delivery.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="py-32 bg-zinc-950">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <h2 class="text-5xl font-bold text-center mb-16">What Our Clients Say</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass p-10 sharp-edge">
+                    <p class="italic">"Best industrial supplier in North India. Never compromised on quality."</p>
+                    <div class="mt-8 font-medium">— Rajesh Sharma, Project Director, ABC Infra</div>
+                </div>
+                <div class="glass p-10 sharp-edge">
+                    <p class="italic">"Timely delivery and genuine products. Saved us multiple headaches."</p>
+                    <div class="mt-8 font-medium">— Priya Malhotra, Founder, BuildTech Solutions</div>
+                </div>
+                <div class="glass p-10 sharp-edge">
+                    <p class="italic">"Excellent support team and competitive pricing. Highly recommended."</p>
+                    <div class="mt-8 font-medium">— Amit Verma, Site Manager, Delhi Metro Project</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-32 bg-black">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <div class="grid md:grid-cols-2 gap-20">
+                <div>
+                    <h2 class="text-6xl font-bold tracking-tighter">Ready to start your next project?</h2>
+                    <p class="text-2xl text-zinc-400 mt-6">Talk to our experts today.</p>
+                    <div class="mt-16">
+                        <a href="tel:9999999999" class="text-5xl font-mono hover:text-amber-400 transition-colors">99999
+                            99999</a>
+                    </div>
+                </div>
+                <div class="glass p-12 sharp-edge">
+                    <form class="space-y-8">
+                        <input type="text" placeholder="Your Name / Company"
+                            class="w-full bg-transparent border-b border-white/30 pb-4 focus:outline-none">
+                        <input type="tel" placeholder="Phone Number"
+                            class="w-full bg-transparent border-b border-white/30 pb-4 focus:outline-none">
+                        <textarea placeholder="Project Requirements" rows="5"
+                            class="w-full bg-transparent border-b border-white/30 pb-4 focus:outline-none"></textarea>
+                        <button type="submit"
+                            class="w-full py-8 bg-gradient-to-r from-amber-400 to-orange-500 text-black font-semibold text-xl sharp-edge">SEND
+                            REQUEST →</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-zinc-950 py-12 border-t border-white/10 text-center text-sm opacity-60">
+        © 2026 Your Company • Premium Industrial Hardware &amp; Supplies • All Rights Reserved
+    </footer>
+
+    <script>
+        // Counter Animation
+        function animateValue(id, start, end, duration) {
+            let startTimestamp = null;
+            const step = (timestamp) => {
+                if (!startTimestamp) startTimestamp = timestamp;
+                const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                const value = Math.floor(progress * (end - start) + start);
+                document.getElementById(id).innerHTML = value;
+                if (progress < 1) window.requestAnimationFrame(step);
+            };
+            window.requestAnimationFrame(step);
+        }
+        window.onload = () => {
+            animateValue("years", 0, 11, 1500);
+            animateValue("clients", 0, 12400, 2000);
+        };
+    </script>
+</body>
+
+</html>
